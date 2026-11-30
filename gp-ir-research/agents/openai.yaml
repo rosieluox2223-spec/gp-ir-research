@@ -1,0 +1,13 @@
+interface:
+  display_name: GP IR 机构研究
+  short_description: 研究潜在 LP、母基金、产业国资和关键人，核验财报、出资条款与来源
+  default_prompt: 用 $gp-ir-research 研究【机构名称】，核验 LP 出资、基金条款和关键人，输出机构研究报告。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
